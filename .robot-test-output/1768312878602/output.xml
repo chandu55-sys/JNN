@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.0 (Python 3.10.11 on win32)" generated="2026-01-13T19:31:19.175824" rpa="false" schemaversion="5">
+<suite id="s1" name="AAAA-123 Hello World User Story" source="c:\web_application\test\Tests\Sample\AAAA-123 Hello World User Story.robot">
+<kw name="Log To Console" owner="BuiltIn" type="SETUP">
+<arg>Keyword is executed once before first test in the suite</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-01-13T19:31:20.656244" elapsed="0.000000"/>
+</kw>
+<test id="s1-t1" name="Hello World is tested correctly" line="11">
+<kw name="Log To Console" owner="BuiltIn" type="SETUP">
+<arg>This keyword is executed before every test</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-01-13T19:31:20.658244" elapsed="0.000000"/>
+</kw>
+<kw name="Given I concatenate hello with world" owner="Support_Sample">
+<kw name="Concatenates hello with world" owner="Support_Sample">
+<kw name="Set Suite Variable" owner="BuiltIn">
+<msg time="2026-01-13T19:31:20.662763" level="INFO">${result} = helloworld</msg>
+<arg>${result}</arg>
+<arg>helloworld</arg>
+<doc>Makes a variable available everywhere within the scope of the current suite.</doc>
+<status status="PASS" start="2026-01-13T19:31:20.661764" elapsed="0.001997"/>
+</kw>
+<status status="PASS" start="2026-01-13T19:31:20.660245" elapsed="0.003516"/>
+</kw>
+<status status="PASS" start="2026-01-13T19:31:20.659245" elapsed="0.004516"/>
+</kw>
+<kw name="Then I receive result as helloworld" owner="Support_Sample">
+<kw name="Results received as helloworld" owner="Support_Sample">
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${result}</arg>
+<arg>helloworld</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-01-13T19:31:20.664759" elapsed="0.000000"/>
+</kw>
+<status status="PASS" start="2026-01-13T19:31:20.664759" elapsed="0.000000"/>
+</kw>
+<status status="PASS" start="2026-01-13T19:31:20.663761" elapsed="0.000998"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn" type="TEARDOWN">
+<arg>This keyword is executed after every test</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-01-13T19:31:20.665758" elapsed="0.000000"/>
+</kw>
+<doc>Test to check that the setup is working currently through string</doc>
+<tag>AAAA-123</tag>
+<tag>debug_listener_messages</tag>
+<tag>helloworld</tag>
+<tag>regression</tag>
+<tag>SampleTest</tag>
+<status status="PASS" start="2026-01-13T19:31:20.656244" elapsed="0.009514"/>
+</test>
+<kw name="Log To Console" owner="BuiltIn" type="TEARDOWN">
+<arg>Keyword is executed once after last test in the suite</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-01-13T19:31:20.666762" elapsed="0.000000"/>
+</kw>
+<doc>Checks for setup to work correctly. Jira-ID: AAAA-123</doc>
+<status status="PASS" start="2026-01-13T19:31:19.180848" elapsed="1.485914"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="1" fail="0" skip="0">AAAA-123</stat>
+<stat pass="1" fail="0" skip="0">debug_listener_messages</stat>
+<stat pass="1" fail="0" skip="0">helloworld</stat>
+<stat pass="1" fail="0" skip="0">regression</stat>
+<stat pass="1" fail="0" skip="0">SampleTest</stat>
+</tag>
+<suite>
+<stat pass="1" fail="0" skip="0" id="s1" name="AAAA-123 Hello World User Story">AAAA-123 Hello World User Story</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2026-01-13T19:31:20.614173" level="WARN">Imported library 'c:\web_application\test\Data\Web\Dev\xpaths.py' contains no keywords.</msg>
+</errors>
+</robot>

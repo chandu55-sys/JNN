@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.0 (Python 3.10.11 on win32)" generated="2026-01-13T11:31:50.729222" rpa="false" schemaversion="5">
+<suite id="s1" name="Sample" source="C:\web_application\test\Tests\Sample">
+<suite id="s1-s1" name="AAAA-125 Calculator app tests" source="C:\web_application\test\Tests\Sample\AAAA-125 Calculator app tests.robot">
+<kw name="Navigate to calculator browser" owner="Support_Sample" type="SETUP">
+<kw name="Open page to calculator in browser" owner="Support_Sample">
+<kw name="Add options to global browser options from list" owner="Support_Web">
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Variable Should Exist" owner="BuiltIn">
+<msg time="2026-01-13T11:31:52.109459" level="FAIL">Variable '${global_browser_options}' does not exist.</msg>
+<arg>${global_browser_options}</arg>
+<doc>Fails unless the given variable exists within the current scope.</doc>
+<status status="FAIL" start="2026-01-13T11:31:52.109459" elapsed="0.000000">Variable '${global_browser_options}' does not exist.</status>
+</kw>
+<msg time="2026-01-13T11:31:52.109459" level="INFO">${docker_check} = False</msg>
+<var>${docker_check}</var>
+<arg>Variable Should Exist</arg>
+<arg>${global_browser_options}</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-01-13T11:31:52.109459" elapsed="0.000000"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<msg time="2026-01-13T11:31:52.109459" level="FAIL">Variable '${global_browser_options}' not found.</msg>
+<var>${list_prefs}</var>
+<arg>${docker_check}==False</arg>
+<arg>${global_browser_options}=</arg>
+<arg>Create Chrome Options for download preferences</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="FAIL" start="2026-01-13T11:31:52.109459" elapsed="0.000000">Variable '${global_browser_options}' not found.</status>
+</kw>
+<for flavor="IN">
+<iter>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${global_browser_options}</arg>
+<arg>add_argument</arg>
+<arg>${preference}</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="NOT RUN" start="2026-01-13T11:31:52.109459" elapsed="0.000000"/>
+</kw>
+<var name="${preference}"/>
+<status status="NOT RUN" start="2026-01-13T11:31:52.109459" elapsed="0.000000"/>
+</iter>
+<var>${preference}</var>
+<value>@{additional_options}</value>
+<status status="NOT RUN" start="2026-01-13T11:31:52.109459" elapsed="0.000000"/>
+</for>
+<return>
+<value>${global_browser_options}</value>
+<status status="NOT RUN" start="2026-01-13T11:31:52.109459" elapsed="0.000000"/>
+</return>
+<var>${options}</var>
+<arg>--incognito</arg>
+<status status="FAIL" start="2026-01-13T11:31:52.109459" elapsed="0.000000">Variable '${global_browser_options}' not found.</status>
+</kw>
+<kw name="Open Browser" owner="SeleniumLibrary">
+<arg>${wvar('calculator_url')}</arg>
+<arg>${browser}</arg>
+<arg>options=${options}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="NOT RUN" start="2026-01-13T11:31:52.109459" elapsed="0.000000"/>
+</kw>
+<status status="FAIL" start="2026-01-13T11:31:52.109459" elapsed="0.000000">Variable '${global_browser_options}' not found.</status>
+</kw>
+<kw name="Wait until the page has loaded successfully" owner="Support_Sample">
+<status status="NOT RUN" start="2026-01-13T11:31:52.109459" elapsed="0.000000"/>
+</kw>
+<status status="FAIL" start="2026-01-13T11:31:52.109459" elapsed="0.000000">Variable '${global_browser_options}' not found.</status>
+</kw>
+<test id="s1-s1-t1" name="Addition is tested successfully" line="10">
+<doc>Test to check Addition on calculator is working correctly</doc>
+<tag>AAAA-125</tag>
+<tag>addition</tag>
+<tag>Calculator</tag>
+<tag>debug_listener_messages</tag>
+<tag>Sample</tag>
+<status status="FAIL" start="2026-01-13T11:31:52.109459" elapsed="0.000000">Parent suite setup failed:
+Variable '${global_browser_options}' not found.</status>
+</test>
+<kw name="Close All Browsers" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2026-01-13T11:31:52.109459" elapsed="0.010892"/>
+</kw>
+<doc>Tests Calculator app functionality. Jira-ID: AAAA-125</doc>
+<status status="FAIL" start="2026-01-13T11:31:50.757788" elapsed="1.362563">Suite setup failed:
+Variable '${global_browser_options}' not found.</status>
+</suite>
+<doc>Sample Tests</doc>
+<status status="FAIL" start="2026-01-13T11:31:50.731229" elapsed="1.391802"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="0" fail="1" skip="0">AAAA-125</stat>
+<stat pass="0" fail="1" skip="0">addition</stat>
+<stat pass="0" fail="1" skip="0">Calculator</stat>
+<stat pass="0" fail="1" skip="0">debug_listener_messages</stat>
+<stat pass="0" fail="1" skip="0">Sample</stat>
+</tag>
+<suite>
+<stat pass="0" fail="1" skip="0" id="s1" name="Sample">Sample</stat>
+<stat pass="0" fail="1" skip="0" id="s1-s1" name="AAAA-125 Calculator app tests">Sample.AAAA-125 Calculator app tests</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

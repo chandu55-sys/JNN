@@ -1,0 +1,5 @@
+---
+- service: eat-jenkins     # Name of the service subscription
+  teamKey: zzzz            # EAT Jenkins instance key (e.g. TABC for tabc-dev)
+  jenkinsType: dev         # EAT Jenkins Instance type, e.g dev, release
+  environment: Production

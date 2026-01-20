@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.0 (Python 3.10.11 on win32)" generated="2026-01-13T19:39:25.426018" rpa="false" schemaversion="5">
+<suite id="s1" name="Test" source="C:\web_application\test">
+<suite id="s1-s1" name="Tests" source="C:\web_application\test\Tests">
+<kw name="Setup highest level suite" type="SETUP">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-01-13T19:39:26.511818" level="FAIL">Variable '${test_server}' not found.</msg>
+<var>${d.test_server}</var>
+<arg>${test_server}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="FAIL" start="2026-01-13T19:39:26.510803" elapsed="0.017601">Variable '${test_server}' not found.</status>
+</kw>
+<kw name="Reset screenshot count variable" owner="Support">
+<status status="NOT RUN" start="2026-01-13T19:41:50.428921" elapsed="0.001507"/>
+</kw>
+<kw name="Set Global Variable" owner="BuiltIn">
+<arg>${screenshot_taking}</arg>
+<arg>${True}</arg>
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<status status="NOT RUN" start="2026-01-13T19:41:50.430428" elapsed="0.001014"/>
+</kw>
+<kw name="Setup linux execution" owner="Support">
+<status status="NOT RUN" start="2026-01-13T19:41:50.432436" elapsed="0.000000"/>
+</kw>
+<kw name="Set Suite Metadata" owner="BuiltIn">
+<arg>environment</arg>
+<arg>${test_server}</arg>
+<doc>Sets metadata for the current test suite.</doc>
+<status status="NOT RUN" start="2026-01-13T19:41:50.433436" elapsed="0.000000"/>
+</kw>
+<status status="FAIL" start="2026-01-13T19:39:26.508190" elapsed="143.925246">Variable '${test_server}' not found.</status>
+</kw>
+<suite id="s1-s1-s1" name="Sample" source="C:\web_application\test\Tests\Sample">
+<suite id="s1-s1-s1-s1" name="AAAA-123 Hello World User Story" source="C:\web_application\test\Tests\Sample\AAAA-123 Hello World User Story.robot">
+<test id="s1-s1-s1-s1-t1" name="Hello World is tested correctly" line="11">
+<doc>Test to check that the setup is working currently through string</doc>
+<tag>AAAA-123</tag>
+<tag>debug_listener_messages</tag>
+<tag>helloworld</tag>
+<tag>Regression</tag>
+<tag>Sample</tag>
+<tag>SampleTest</tag>
+<status status="FAIL" start="2026-01-13T19:42:05.451727" elapsed="0.002050">Parent suite setup failed:
+Variable '${test_server}' not found.</status>
+</test>
+<doc>Checks for setup to work correctly. Jira-ID: AAAA-123</doc>
+<status status="FAIL" start="2026-01-13T19:42:05.450190" elapsed="0.006531">Parent suite setup failed:
+Variable '${test_server}' not found.</status>
+</suite>
+<doc>Sample Tests</doc>
+<status status="FAIL" start="2026-01-13T19:41:50.444567" elapsed="15.016727">Parent suite setup failed:
+Variable '${test_server}' not found.</status>
+</suite>
+<doc>Testing functionality through Robot Framework</doc>
+<status status="FAIL" start="2026-01-13T19:39:25.489509" elapsed="159.976788">Suite setup failed:
+Variable '${test_server}' not found.</status>
+</suite>
+<status status="FAIL" start="2026-01-13T19:39:25.433558" elapsed="160.037255"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="0" fail="1" skip="0">AAAA-123</stat>
+<stat pass="0" fail="1" skip="0">debug_listener_messages</stat>
+<stat pass="0" fail="1" skip="0">helloworld</stat>
+<stat pass="0" fail="1" skip="0">Regression</stat>
+<stat pass="0" fail="1" skip="0">Sample</stat>
+<stat pass="0" fail="1" skip="0">SampleTest</stat>
+</tag>
+<suite>
+<stat pass="0" fail="1" skip="0" id="s1" name="Test">Test</stat>
+<stat pass="0" fail="1" skip="0" id="s1-s1" name="Tests">Test.Tests</stat>
+<stat pass="0" fail="1" skip="0" id="s1-s1-s1" name="Sample">Test.Tests.Sample</stat>
+<stat pass="0" fail="1" skip="0" id="s1-s1-s1-s1" name="AAAA-123 Hello World User Story">Test.Tests.Sample.AAAA-123 Hello World User Story</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2026-01-13T19:39:26.468036" level="WARN">Imported library 'C:\web_application\test\Data\Web\Dev\xpaths.py' contains no keywords.</msg>
+</errors>
+</robot>

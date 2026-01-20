@@ -1,0 +1,23 @@
+---
+- createJobsFrom:
+    - main
+    - develop
+
+    # Job Trigger details
+  triggerJobsFrom:
+    - develop
+    - feature/.*
+    - bugfix/.*
+    - hotfix/.*
+
+    # Job Configuration Details
+  jobs:
+    - jobStyle: multi-branch-pipeline
+      jobName: "Project Build"  # Folder name in Jenkins
+      jobCredentials: sourcecode-bitbucket
+      includeBranches:
+        - feature/*
+        - bugfix/*
+        - hotfix/*
+        - develop
+        - main

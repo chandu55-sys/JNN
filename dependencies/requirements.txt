@@ -1,0 +1,43 @@
+robotframework-pabot==2.18.0
+MouseInfo==0.1.3
+python-dateutil==2.9.0.post0
+jira==3.8.0
+PyScreeze==0.1.30
+SQLAlchemy==1.4.52
+beautifulsoup4==4.12.3
+numpy==1.22.3
+requests==2.29.0
+et-xmlfile==1.1.0
+cx_oracle==8.3.0
+robotframework-browser==19.4.0
+openpyxl==3.1.2
+PyRect==0.2.0
+robotframework-datadriver==1.11.1
+urllib3==1.26.18
+PyMsgBox==1.0.9
+robotframework-lint==1.1
+Pillow==10.3.0
+six==1.16.0
+robotframework-seleniumlibrary==5.1.3
+pylint==3.1.0
+pyperclip==1.8.2
+robotframework-databaselibrary==1.2.4
+#Also check https://oracle.github.io/odpi/doc/installation.html#overview
+wheel==0.43.0
+selenium==3.141.0
+pandas==2.0.3
+lxml==5.1.0
+PyAutoGUI==0.9.53
+PyTweening==1.0.4
+robotframework-tidy==4.11.0
+robotframework==7.0
+pymysql==1.0.2
+jdcal==1.4.1
+xlrd==2.0.1
+#(May also require: export LDFLAGS="-L/opt/homebrew/Cellar/unixodbc/2.3.9_1/lib"   and  export CPPFLAGS="-I/opt/homebrew/Cellar/unixodbc/2.3.9_1/include")
+pyodbc==5.1.0  # On Mac to install this dependency execute: brew install unixodbc.
+robotframework-csvlib==1.0.2
+#eyes_robotframework==5.4.0
+robotframework-imaplibrary2==0.4.6
+PyYAML==6.0.1
+PyGetWindow==0.0.9

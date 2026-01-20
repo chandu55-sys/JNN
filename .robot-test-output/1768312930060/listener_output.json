@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "test_results": {
+    "Hello World is tested correctly": {
+      "name": "Hello World is tested correctly",
+      "status": "PASS",
+      "message": "",
+      "longname": "AAAA-123 Hello World User Story.Hello World is tested correctly",
+      "starttime": "20260113 19:32:12.182",
+      "endtime": "20260113 19:32:12.188",
+      "source": "c:\\web_application\\test\\Tests\\Sample\\AAAA-123 Hello World User Story.robot",
+      "lineno": 11,
+      "failed_keywords": []
+    }
+  },
+  "call_stacks": {}
+}
